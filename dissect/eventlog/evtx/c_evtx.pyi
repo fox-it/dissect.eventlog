@@ -20,6 +20,7 @@ class _c_evtx(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             magic: __cs__.CharArray | None = ...,
             first_chunk: _c_evtx.uint64 | None = ...,
             last_chunk: _c_evtx.uint64 | None = ...,
@@ -54,6 +55,7 @@ class _c_evtx(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             magic: __cs__.CharArray | None = ...,
             first_record_nr: _c_evtx.uint64 | None = ...,
             last_record_nr: _c_evtx.uint64 | None = ...,
@@ -82,6 +84,7 @@ class _c_evtx(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: _c_evtx.uint32 | None = ...,
             size: _c_evtx.uint32 | None = ...,
             record_id: _c_evtx.uint64 | None = ...,

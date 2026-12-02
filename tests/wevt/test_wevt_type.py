@@ -48,14 +48,14 @@ def test_wevt_ttbl() -> None:
 
 @patch("dissect.eventlog.wevt.wevt_object.TEMP")
 def test_wevt_temp_binxml(mocked_temp: Mock) -> None:
-    ttbl_header = create_header("WEVT_TYPE", signature=b"TTBL", size=0x13F8, nr_of_items=1).dumps()
+    ttbl_header = bytes(create_header("WEVT_TYPE", signature=b"TTBL", size=0x13F8, nr_of_items=1))
     wevtype = TTBL_WEVT_TYPE(0xE78, ttbl_header + TEMP_HEADER)
     for item in wevtype:
         assert item == mocked_temp.return_value
 
 
 def maps_obj(offset: int, data_offset: int) -> bytes:
-    maps_header = create_header("WEVT_TYPE", signature=b"MAPS", size=0x13F8, nr_of_items=1).dumps()
+    maps_header = bytes(create_header("WEVT_TYPE", signature=b"MAPS", size=0x13F8, nr_of_items=1))
     maps_header += (offset + len(maps_header) + 4).to_bytes(byteorder="little", length=4)
     vmap_header = create_header_type("VMAP", signature=b"VMAP", size=0x40, data_offset=data_offset)
     data_item = create_data_item("test")

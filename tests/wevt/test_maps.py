@@ -11,7 +11,7 @@ if TYPE_CHECKING:
 
 
 def maps_obj(offset: int, data_offset: int) -> None:
-    maps_header = create_header("WEVT_TYPE", signature=b"MAPS", size=0x13F8, nr_of_items=1).dumps()
+    maps_header = bytes(create_header("WEVT_TYPE", signature=b"MAPS", size=0x13F8, nr_of_items=1))
     maps_header += (offset + len(maps_header) + 4).to_bytes(byteorder="little", length=4)
     vmap_header = create_header_type("VMAP", signature=b"VMAP", size=0x40, data_offset=data_offset)
     data_item = create_data_item("test")
