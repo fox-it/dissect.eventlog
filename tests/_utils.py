@@ -20,7 +20,7 @@ def create_header_type(type: str, **kwargs: dict[str, Any]) -> bytes:
 
     header_type = create_header(type, **kwargs)
     header_type.data_offset = kwargs.get("data_offset", len(header_type))
-    return header_type.dumps()
+    return bytes(header_type)
 
 
 def create_data_item(data: str) -> bytes:
@@ -28,7 +28,7 @@ def create_data_item(data: str) -> bytes:
     padding = 8 - (data_length % 8)
     size = data_length + padding + 4  # It's 8 byte aligned
     const_data_item = create_header("DATA_ITEM", size=size, name=data + "\x00" * padding)
-    return const_data_item.dumps()
+    return bytes(const_data_item)
 
 
 CHAN_HEADER = (

@@ -8,7 +8,7 @@ class _c_wevt(__cs__.cstruct):
         ProviderId: __cs__.CharArray
         offset: _c_wevt.uint32
         @overload
-        def __init__(self, ProviderId: __cs__.CharArray | None = ..., offset: _c_wevt.uint32 | None = ...): ...
+        def __init__(self, /, ProviderId: __cs__.CharArray | None = ..., offset: _c_wevt.uint32 | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -17,15 +17,16 @@ class _c_wevt(__cs__.cstruct):
         size: _c_wevt.uint32
         unknown: _c_wevt.uint32
         providers: _c_wevt.uint32
-        event_providers: __cs__.Array[c_wevt.Event_Descriptor]
+        event_providers: __cs__.Array[_c_wevt.Event_Descriptor]
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             unknown: _c_wevt.uint32 | None = ...,
             providers: _c_wevt.uint32 | None = ...,
-            event_providers: __cs__.Array[c_wevt.Event_Descriptor] | None = ...,
+            event_providers: __cs__.Array[_c_wevt.Event_Descriptor] | None = ...,
         ): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
@@ -34,7 +35,7 @@ class _c_wevt(__cs__.cstruct):
         type: _c_wevt.uint32
         offset: _c_wevt.uint32
         @overload
-        def __init__(self, type: _c_wevt.uint32 | None = ..., offset: _c_wevt.uint32 | None = ...): ...
+        def __init__(self, /, type: _c_wevt.uint32 | None = ..., offset: _c_wevt.uint32 | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -47,6 +48,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             message_table_id: _c_wevt.uint32 | None = ...,
@@ -63,6 +65,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             nr_of_items: _c_wevt.uint32 | None = ...,
@@ -74,7 +77,7 @@ class _c_wevt(__cs__.cstruct):
         size: _c_wevt.uint32
         name: __cs__.WcharArray
         @overload
-        def __init__(self, size: _c_wevt.uint32 | None = ..., name: __cs__.WcharArray | None = ...): ...
+        def __init__(self, /, size: _c_wevt.uint32 | None = ..., name: __cs__.WcharArray | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -86,6 +89,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             id: _c_wevt.uint32 | None = ...,
             data_offset: _c_wevt.uint32 | None = ...,
             nr: _c_wevt.uint32 | None = ...,
@@ -105,6 +109,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             nr_of_items: _c_wevt.uint32 | None = ...,
@@ -127,6 +132,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             unknown0: _c_wevt.uint32 | None = ...,
             input_type: _c_wevt.uint8 | None = ...,
             output_type: _c_wevt.uint8 | None = ...,
@@ -142,7 +148,7 @@ class _c_wevt(__cs__.cstruct):
         unknown: _c_wevt.uint32
         data_offset: _c_wevt.uint32
         @overload
-        def __init__(self, unknown: _c_wevt.uint32 | None = ..., data_offset: _c_wevt.uint32 | None = ...): ...
+        def __init__(self, /, unknown: _c_wevt.uint32 | None = ..., data_offset: _c_wevt.uint32 | None = ...): ...
         @overload
         def __init__(self, fh: bytes | memoryview | bytearray | BinaryIO, /): ...
 
@@ -154,6 +160,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             id: _c_wevt.uint32 | None = ...,
             message_table_id: _c_wevt.uint32 | None = ...,
             mui_id: __cs__.CharArray | None = ...,
@@ -169,6 +176,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             bitmask: _c_wevt.uint64 | None = ...,
             message_table_id: _c_wevt.uint32 | None = ...,
             data_offset: _c_wevt.uint32 | None = ...,
@@ -183,6 +191,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             id: _c_wevt.uint32 | None = ...,
             message_table_id: _c_wevt.uint32 | None = ...,
             data_offset: _c_wevt.uint32 | None = ...,
@@ -209,6 +218,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             id: _c_wevt.uint16 | None = ...,
             version: _c_wevt.uint8 | None = ...,
             channel: _c_wevt.uint8 | None = ...,
@@ -236,6 +246,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             task_id: _c_wevt.uint16 | None = ...,
             value: _c_wevt.uint16 | None = ...,
             message_table_id: _c_wevt.uint32 | None = ...,
@@ -251,6 +262,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             data_offset: _c_wevt.uint32 | None = ...,
@@ -265,6 +277,7 @@ class _c_wevt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             signature: __cs__.CharArray | None = ...,
             size: _c_wevt.uint32 | None = ...,
             data_offset: _c_wevt.uint32 | None = ...,

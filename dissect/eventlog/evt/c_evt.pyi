@@ -24,6 +24,7 @@ class _c_evt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             HeaderSize: _c_evt.uint32 | None = ...,
             Signature: __cs__.CharArray | None = ...,
             MajorVersion: _c_evt.uint32 | None = ...,
@@ -61,6 +62,7 @@ class _c_evt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             Length: _c_evt.uint32 | None = ...,
             Reserved: _c_evt.uint32 | None = ...,
             RecordNumber: _c_evt.uint32 | None = ...,
@@ -96,6 +98,7 @@ class _c_evt(__cs__.cstruct):
         @overload
         def __init__(
             self,
+            /,
             RecordSizeBeginning: _c_evt.uint32 | None = ...,
             One: _c_evt.uint32 | None = ...,
             Two: _c_evt.uint32 | None = ...,
